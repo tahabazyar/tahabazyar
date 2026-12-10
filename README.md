@@ -16,7 +16,7 @@ I developed the workout planner, a core feature of our four-person team’s mobi
 
 ## Technical skills
 
-- **Web development** · React, TypeScript, Node.js, Express, PostgreSQL and MySQL
+- **Web development** · React, TypeScript, Node.js, Express and PostgreSQL
 - **Mobile development** · React Native, Expo, JavaScript and Firebase Cloud Firestore
 
 ## Education and experience
