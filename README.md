@@ -6,7 +6,7 @@ I’m an AUT software development graduate based in Auckland. I work in IT suppo
 
 ### [RND Foodie](https://github.com/tahabazyar/RND-Foodie) · Food-control dashboard
 
-I built the Testo integration for our team’s dashboard so the client could bring readings from their fridge monitors into the website. My workflow imports Testo CSV exports into PostgreSQL, skips readings already stored and lets staff filter by fridge or date, review temperature alerts and export the results.
+I built the Testo integration for our team’s dashboard so the client could bring readings from their fridge monitors into the website. Our team used MySQL for the AUT project. The Testo workflow imports CSV exports, skips readings already stored and lets staff filter by fridge or date, review temperature alerts and export the results.
 
 [Explore my initial implementation](https://github.com/tahabazyar/RND-Foodie/commit/27d1e9858012e556c92e778814260e9e8c7189e5) · [See the CSV import and dashboard changes](https://github.com/tahabazyar/RND-Foodie/commit/2e59999dfcafbffdcb4b016341b3b9f3e7367bca)
 
@@ -16,7 +16,7 @@ I developed the workout planner, a core feature of our four-person team’s mobi
 
 ## Technical skills
 
-- **Web development** · React, TypeScript, Node.js, Express and PostgreSQL
+- **Web development** · React, TypeScript, Node.js, Express and MySQL
 - **Mobile development** · React Native, Expo, JavaScript and Firebase Cloud Firestore
 
 ## Education and experience
