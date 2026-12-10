@@ -1,6 +1,6 @@
 ![Taha Bazyar · Software development](assets/profile-banner.svg)
 
-I’m a software development graduate in Auckland, New Zealand. I currently work in IT support and am looking for a graduate or junior software engineering role.
+I’m an AUT software development graduate based in Auckland. I work in IT support at Mobile Mentor and am looking for a graduate or junior software engineering role.
 
 ## Selected projects
 
@@ -10,7 +10,7 @@ I built the Testo integration for our team’s dashboard so the client could bri
 
 [Explore my initial implementation](https://github.com/tahabazyar/RND-Foodie/commit/27d1e9858012e556c92e778814260e9e8c7189e5) · [See the CSV import and dashboard changes](https://github.com/tahabazyar/RND-Foodie/commit/2e59999dfcafbffdcb4b016341b3b9f3e7367bca)
 
-### Hustle Muscle · Personalised workout planning
+### [Hustle Muscle](https://github.com/tahabazyar/hustlemuscle-showcase) · Personalised workout planning
 
 I developed the workout planner, a core feature of our four-person team’s mobile app. It builds a weekly programme around a user’s goal, experience, equipment and available training days. One challenge was finding enough suitable exercises when the catalogue had few exact matches. I refined the selection logic to use suitable lower-experience alternatives and avoid repeating an exercise within a session.
 
