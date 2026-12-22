@@ -32,14 +32,12 @@ A mobile fitness app built by a team of four. **My part:** the workout planner, 
 
 ## Tools and languages
 
-| Area | What I’ve used on these projects |
+| Area | Technologies |
 | --- | --- |
-| **Languages** | TypeScript, JavaScript, SQL, HTML, CSS |
-| **Web front end** | React, React Router, Vite |
-| **Back end** | Node.js, Express, REST APIs, JWT authentication |
-| **Mobile** | React Native, Expo, React Navigation |
-| **Data** | PostgreSQL, Cloud Firestore, Firebase Authentication |
-| **Testing and delivery** | Jest, Node.js test runner, GitHub Actions, Git, npm |
+| **Languages** | TypeScript, JavaScript, HTML, CSS |
+| **Frameworks** | React, React Native, Expo, Node.js, Express |
+| **Data and services** | PostgreSQL, Cloud Firestore, Firebase Authentication |
+| **Tools** | Git, GitHub |
 
 ## Education and experience
 
