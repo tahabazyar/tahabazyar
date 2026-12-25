@@ -34,7 +34,7 @@ A mobile fitness app built by a team of four. **My part:** the workout planner, 
 
 | Area | Technologies |
 | --- | --- |
-| **Languages** | TypeScript, JavaScript, HTML, CSS |
+| **Languages** | TypeScript, JavaScript, SQL, HTML, CSS |
 | **Frameworks** | React, React Native, Expo, Node.js, Express |
 | **Data and services** | PostgreSQL, Cloud Firestore, Firebase Authentication |
 | **Tools** | Git, GitHub |
